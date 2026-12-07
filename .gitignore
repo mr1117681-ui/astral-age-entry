@@ -1,0 +1,4 @@
+# Build artefacts (not shipped)
+still-*.png
+*.log
+.DS_Store
